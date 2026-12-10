@@ -1,0 +1,11 @@
+{
+  "name": "guutit-infoapp",
+  "version": "1.0.316",
+  "description": "Build, convert, combine and render Guut InfoApps (interactive dashboards) from Claude. Bundles the Guutit InfoApp Bridge tools with a skill that builds a complete InfoApp end to end.",
+  "author": {
+    "name": "GUUT",
+    "url": "https://guutit.com"
+  },
+  "homepage": "https://guutit.com",
+  "keywords": ["guut", "infoapp", "dashboard", "data visualization", "mcp"]
+}
